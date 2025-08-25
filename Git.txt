@@ -1,0 +1,103 @@
+1. What is Git?
+-> Git is a distributed version control system (DVCS) used to track changes in files, especially source code, throughout the development lifecycle. It allows multiple developers to collaborate 
+    simultaneously without overwriting each other's work, ensuring version management, history tracking, and controlled deployment.
+	-Distributed: Each developer has a complete copy(repo) with full history.
+ 	-Version Control: Maintains records of every change with timestamps and author details.
+	-Essential for DevOps: Integrates with CICD pipelines, automates code deployment, and maintains infrastructure as code.
+
+2.Why is Git Important in DevOps?
+-> -Enables continuous integration (CI) by automatically triggering builds after each commit.
+    -Facilitates continuous delivery (CD) by maintaining release-ready code.
+    -Helps in team collaboration by managing branches and merges.
+    -Tracks changes to infrastructure (Ansible, Terraform , Kubernetes , manifests) as well as application code.
+
+3.Core Components of Git
+A. Repository(Repo)
+	*A directory where Git tracks changes.
+	*Contains:
+		-Working Directory -- Your actual files.
+		-Staging Area(Index)  -- Prepares changes before commit.	
+		- Local Repository -- History stored in .git directory.
+		-Remote Repository -- Centralized repo on platforms like GitHub , GitLab etc.
+B. Commit
+	*A snapshot of the project at a particular point in time.
+	*Each commit has :- 
+		-Unique hash ID. 
+		-Author and timestamp. 
+		-Commit message describing the change.
+C. Branch
+	*A movable pointer to commit
+	*Enables parallel development without affecting main code.
+	*Common branches: main , develop , feature/* , release/* , hotfix/*
+D. Tags
+	*Used to mark important commits (release: v1.0).
+E. Remote
+	*A version of your repo hosted on a server.
+	*Ex: origin 
+
+4.Git Workflow(DevOps-Oriented)
+	1) Clone or Initialize Repo:
+		-git clone <url> or git init
+	2) Mark Changes:
+		-Modify /add/delete files.
+	3) Stage Changes:
+		-git add <file> or git add.
+	4) Commit Changes:
+		-git commit "Added new feature".
+	5)Push to Remote:
+		-git push origin main.
+	6)Deploy via CI/CD:
+		-Jenkins/GitLab CI triggers pipeline on push.
+
+5.Common Git Commands
+	-git init - Create a new Git repository. 
+	-git clone <repo url> - Download a repository from a remote  
+	-git status - View current changes. git add <file> Add changes to staging. 
+	-git commit -m "message"- Save snapshot. • git pull-Fetch and merge from remote.  
+	-git push - Upload commits to remote repository. 
+	-git log - View commit history. 
+	-git branch -List/create branches.
+	-git merge - 
+
+6.Git Branching Strategies for DevOps
+	*Git Flow:
+		-Main(main) --> Production ready
+		-Develop (develop) -> Integration branch. 
+		-Feature branches for development.
+	*GitHub Flow:
+		-Lightweight: feature branch - pull request -> main.
+	*Trunk-Based Development:
+		-Short-lived branches, frequent merges.
+
+7.Advantages of Git in DevOps
+	-High-Speed performance for versioning
+	-Supports distributed teams.
+	-Seamless integration with CI/CD tools( Jenkins, Gitlab , Azure DevOps)
+	-Reduces deployment risks via rollback.
+	-Enables automated code reviews and approvals. 
+###################################################################
+
+1.What is Docker?
+-> Docker is an open source forsiorm that. allows developers to build, package, and run applications in lightweight, portable containers. It ensures consistency across multiple environments -dev.
+
+2. Key Docker Components.
+	A. Docker Client :- The primary interface for users to interact with Docker. Executes docker commands (eg: docker run, docker ps ).
+	B. Docker Daemon (dockard) :-  The background service responsible for building, running, and managing containers, vag.
+	C. Docker Engine :- Combines Docker Daemon, REST API, and Docker CLI , Acts as the complete core platform for running Docker.
+	D.Docker Images :- Read only templates used to create containers , Built using a Dockerfile containing instructions (FROM , RUN , COPY , CMD)
+	E.Docker Containers :- Running instances of Docker images , Lightweight and isolated enviroments, babam.
+	F.Docker Registries :- Storages and distribution system for Docker images.
+					   Eg: Docker Hub
+	G.Docker Volume :- Persistent storage mechanisms for containers. Data is stored outside the containers filesystem.
+					Used with : docker create and docker run -v
+	I.Docker Compose :- Tool for defining and run multi-container applications. Using a YAML file a docker - compose, yml and volumes.
+3.Api Server
+-> The API server is the front-end of the control panel and the only component in the control panel is that we interact with directly. Internal system components as well as external user components
+    as well external user components , all communicate via the same API
+
+
+
+
+
+
+	
